@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>請求書作成を30分短縮する手順｜しごと道具帖</title>
+<meta name="description" content="請求書作成の手作業を減らす手順を工程ごとに解説。取引先・品目マスタ、定型請求の自動作成、インボイス対応と保存まで、弥生とマネーフォワードで比べます。">
+<meta name="theme-color" content="#174c3a">
+<link rel="canonical" href="https://isseyuuu.github.io/shigoto-dogu/articles/invoice-workflow.html">
+<link rel="icon" href="../assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="しごと道具帖">
+<meta property="og:title" content="請求書作成を30分短縮する手順｜しごと道具帖">
+<meta property="og:description" content="請求書作成の手作業を減らす手順を工程ごとに解説。取引先・品目マスタ、定型請求の自動作成、インボイス対応と保存まで、弥生とマネーフォワードで比べます。">
+<meta property="og:url" content="https://isseyuuu.github.io/shigoto-dogu/articles/invoice-workflow.html">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "請求書作成を30分短縮する手順",
+      "description": "請求書作成の手作業を減らす手順を工程ごとに解説。取引先・品目マスタ、定型請求の自動作成、インボイス対応と保存まで、弥生とマネーフォワードで比べます。",
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "author": {
+        "@type": "Organization",
+        "name": "しごと道具帖編集部"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "しごと道具帖編集部"
+      },
+      "mainEntityOfPage": "https://isseyuuu.github.io/shigoto-dogu/articles/invoice-workflow.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://isseyuuu.github.io/shigoto-dogu/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "請求書の効率化",
+          "item": "https://isseyuuu.github.io/shigoto-dogu/articles/invoice-workflow.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+<header class="site-header">
+<a class="logo" href="../index.html">しごと道具帖</a>
+<nav>
+<a href="../index.html#articles">仕事道具</a>
+<a href="../articles/accounting-comparison.html">会計ソフト比較</a>
+<a href="../about.html">運営方針</a>
+<a href="../privacy.html">プライバシー</a>
+</nav>
+</header>
+<nav class="breadcrumb" aria-label="パンくずリスト">
+<ol>
+<li><a href="../index.html">ホーム</a></li>
+<li aria-current="page">請求書の効率化</li>
+</ol>
+</nav>
+<main class="article" id="main">
+<p class="eyebrow">請求書の効率化</p>
+<h1>請求書作成を30分短縮する手順</h1>
+<p>本記事は広告(アフィリエイト)を含みます</p>
+<p class="meta">公開・最終更新：2026年12月13日　公式情報確認済み</p>
+<p>請求書作成の時間を削る手順は、取引先・品目のマスタ登録、定型請求の複製・自動作成、送付と保存の一体化、仕訳連携の4点を整えることです。月5〜10通をExcel・Wordで手作りし、定型請求がある個人事業主・フリーランスを想定しています。</p>
+<p>月末に時間を取っているのは、請求書を「作る」作業そのものより周辺の工程です。</p>
+<p>宛名のコピー、品目と単価の打ち直しと検算、前月ファイルの日付修正、PDF化とメール送付、控えの保存、会計ソフトへの売上入力。どれも1回は数分ですが、取引先の数だけ繰り返され、月末にまとまって出てきます。</p>
+<p>効率化の対象は入力速度ではなく、<strong>同じ情報を二度入力する工程そのもの</strong>です。工程ごとに、何を登録・設定すれば作業が消えるかを見ていきます。</p>
+<h2>「30分短縮」の前提と内訳</h2>
+<p><strong>前提</strong>：Excel・Wordで請求書を手作業で作っており、月5〜10通程度を発行している場合。取引先や内容に繰り返しがあること。</p>
+<p>下の表は、その前提で工程ごとの削減見込みを積み上げた<strong>試算の一例</strong>です。実測データではありません。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th scope="col">工程</th><th scope="col">手作業で起きていること</th><th scope="col">削減目安（月合計）</th></tr>
+</thead>
+<tbody>
+<tr><td>① 取引先情報の再入力</td><td>宛名・住所・敬称・送付先を毎回コピー、入力</td><td>約3分</td></tr>
+<tr><td>② 品目・単価・税率の再入力と計算確認</td><td>明細を打ち直し、合計・税額を検算</td><td>約8分</td></tr>
+<tr><td>③ 定型請求の作り直し</td><td>前月ファイルを開き、日付・金額・件名を修正</td><td>約6分</td></tr>
+<tr><td>④ 送付</td><td>PDF化、メール文面作成、添付、宛先確認</td><td>約6分</td></tr>
+<tr><td>⑤ 保存・ファイリング</td><td>控えの命名、フォルダ振り分け</td><td>約3分</td></tr>
+<tr><td>⑥ 会計ソフトへの仕訳転記</td><td>請求日・金額・取引先を売上として入力</td><td>約4分</td></tr>
+<tr><td><strong>合計</strong></td><td></td><td><strong>約30分</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p>※試算条件：月5〜10通、取引先・明細に繰り返しあり、手作業運用からの移行。各分数は目安であり、通数と定型度で変動します。</p>
+<p>この数字は条件で大きく動きます。</p>
+<ul>
+<li>月の通数が3通以下なら、短縮幅は小さくなります。</li>
+<li>毎回明細がまったく違う請求が中心なら、②と③の削減は伸びません。</li>
+<li>逆に定型請求が多く、通数が10通を超えるなら、30分を上回る可能性があります。</li>
+</ul>
+<p>削減の大半は②③④に集中します。全工程を一度に整えなくても、効果の大きいところから着手できます。</p>
+<h2>手順：工程ごとに「何を登録すれば消えるか」</h2>
+<h3>1. 取引先をマスタ化する（工程①）</h3>
+<p>取引先の宛名・住所・送付先を登録すれば、作成時は選ぶだけです。マネーフォワード クラウド請求書にも弥生のMisocaにも、取引先の登録機能があります。マネーフォワードにはCSVでの一括登録もあるため、取引先が多い場合はExcelの顧客リストをそのまま取り込めます。ただしプランによって取引先の登録件数に差があるので、自分の取引先数に収まるかは契約前に確認してください。</p>
+<p>登録時に<strong>敬称、備考欄の定型文、振込先の扱い</strong>を決めておけば、以降すべてに反映されます。</p>
+<h3>2. 品目マスタを作り、選択式にする（工程②）</h3>
+<p>時間を取るのは金額入力より「合計は合っているか」の確認です。品目名・単価・税区分を登録し明細を選択式にすれば、確認は数量だけに絞られます。</p>
+<ul>
+<li><strong>Misoca</strong>：取引先・品目（商品名・単価）をマスター登録し、プルダウンで選択できます。単価×数量から小計と消費税（内税・外税）が自動計算されます。</li>
+<li><strong>マネーフォワード クラウド請求書</strong>：取引先・品目を登録できます。品目のCSVアップロードはプランによって使えるかどうかが変わります。</li>
+</ul>
+<p>登録のコツは、<strong>請求頻度の高い上位5品目だけ先に入れる</strong>ことです。全品目を網羅しようとすると登録作業が重くなり、効率化の着手前に止まります。</p>
+<h3>3. 定型請求は複製・自動作成に任せる（工程③）</h3>
+<p>毎月同じ内容の請求は、前月のExcelを開いて直す運用をやめます。</p>
+<ul>
+<li><strong>Misoca</strong>：作成済みの帳票を複製できます。加えて、一定周期での自動作成を予約できます。顧問料や保守費のように毎月同額・同内容の請求は、この予約で作成工程そのものを省けます。</li>
+<li><strong>マネーフォワード クラウド請求書</strong>：帳票の複製機能があり、取引先・件名・明細・振込先や備考などが引き継がれます。直すのは請求日と数量・金額だけです。スケジュールを登録して定期請求書を自動作成する機能もあります。</li>
+</ul>
+<p>複製も定期自動作成も両サービスにあるため、ここは選定の決め手にはなりません。差が出るのは後述する会計との接続です。</p>
+
+<h3>4. 送付と保存を一体にする（工程④⑤）</h3>
+<p>PDF化→メール作成→添付→控えを保存、という流れは、4つの別作業に見えて実際は1つのデータの移動です。<strong>サービス上から直接メール送付し、そのとき同時にデータが保存される状態</strong>にすれば、④と⑤はほぼまとめて消えます。</p>
+<ul>
+<li><strong>マネーフォワード クラウド請求書</strong>：メール送信機能があります。送信時にクラウドBoxへ帳票データを保存でき、電子帳簿保存法に対応する保存方法だと公式が案内しています。</li>
+<li><strong>Misoca</strong>：メール送信、PDF、郵送に対応しています。電子保存はスマート証憑管理（または弥生証憑 Next）との連携が前提です。弥生公式FAQでは、電子取引（電子帳簿保存法第7条）とスキャナ保存（同第4条3項）への対応はスマート証憑管理等の利用で可能とされ、Misocaと連携設定すれば、見積書・納品書・請求書の発行時（郵送・メール送信・共有リンク作成時）に控えが自動送信されます。スマート証憑管理の利用条件はMisocaのプラン契約（有償・無料・無料体験のいずれか）で、無料プランも対象製品に含まれ、基本機能は追加費用なしと公式が案内しています（2026-12-13確認）。なお領収書は自動送信に対応せず、手動アップロードが必要です。</li>
+</ul>
+<p>ここで見落としやすいのが、<strong>メールで送った請求書も電子取引にあたる</strong>点です。国税庁の電子帳簿保存法一問一答によれば、電子取引で授受した請求書等のデータは、データのまま保存する必要があります。印刷して紙で保管するだけでは足りません。保存にあたっては次の2つが要件になります。</p>
+<ul>
+<li><strong>改ざん防止措置</strong>：タイムスタンプ、訂正削除の履歴が残る（または訂正削除ができない）システムの利用、事務処理規程の整備のいずれか</li>
+<li><strong>可視性の確保</strong>：取引年月日・金額・取引先で検索できること（売上規模等による検索要件の緩和あり）</li>
+</ul>
+<p>送付と保存を別々に運用すると、この要件を自前で満たす手間が増えます。保存ルールの詳細や、フォルダ運用で組む場合の手順は、<a href="receipt-bookkeeping-workflow.html">領収書・請求書の保存と記帳のワークフロー</a>にまとめています。本記事では重複を避け、ここまでとします。</p>
+<h3>5. 請求データから売掛仕訳を自動で作る（工程⑥）</h3>
+<p>請求データがあるのに会計ソフトへ再入力している工程です。連携すれば入力自体が要りません。</p>
+<ul>
+<li><strong>マネーフォワード</strong>：クラウド請求書をクラウド会計・クラウド確定申告と連携すると、売掛金の仕訳が自動で作成されます。連携できる仕訳の件数にはプランによる差があります。</li>
+<li><strong>弥生</strong>：Misocaの請求データをやよいの青色申告 オンラインと連携させます。請求日・請求金額などが仕訳（掛売上）として送信され、自動取込・自動仕訳が可能です。なお、Misocaはやよいの青色申告 オンライン本体の機能ではなく、別サービスです。両方を使う前提で設計してください。</li>
+</ul>
+<p>請求画面で入れた取引先名と品目がそのまま仕訳の元データになるため、手順1・2のマスタ整備がここで効きます。</p>
+<h2>インボイス対応で、手作業が危なくなる点</h2>
+<p>登録事業者として請求書を出す場合、手作業のリスクは<strong>記載漏れと計算ミス</strong>です。適格請求書の記載事項は次の6つです（国税庁No.6625）。</p>
+<ol>
+<li>発行事業者の氏名または名称と登録番号</li>
+<li>取引年月日</li>
+<li>取引内容（軽減税率の対象品目である場合はその旨）</li>
+<li>税率ごとに区分して合計した対価の額（税抜または税込）と適用税率</li>
+<li>税率ごとに区分した消費税額等</li>
+<li>交付を受ける事業者の氏名または名称</li>
+</ol>
+<p>なお、適格請求書を交付できるのは、登録を受けた適格請求書発行事業者だけです。</p>
+<p>このうち手作業で事故が起きやすいのは、④と⑤です。税率ごとの合計を出し、税率ごとに消費税額を算出する工程は、複数の税率が混在すると式が複雑になります。消費税額等の端数処理は、1枚の適格請求書につき税率ごとに1回と決まっており、明細ごとに端数処理して合計する方法は認められません（国税庁インボイスQ&amp;A問57）。Excelの数式を作り込んでいても、行の追加や式の上書きで崩れます。</p>
+<p>ソフト側で税率区分と消費税額を計算させる意味は、時間の節約だけではありません。<strong>計算ロジックを毎回自分で検証する必要がなくなる</strong>点にあります。Misocaは税率ごとの合計額と消費税額の自動集計に対応し、適格請求書の発行が可能だと公式が明記しています。マネーフォワード クラウド請求書も、インボイス制度への対応を公式が明記しています。税率については、明細に軽減税率8%を設定でき、標準・軽減以外の任意の税率は追加・設定できないことが公式FAQで確認できます（2026-12-13確認）。<!-- 要確認: マネーフォワード クラウド請求書の消費税額の端数処理（切り捨て・四捨五入等の設定可否と初期値）（公式ヘルプ・FAQに明記が見当たらず、実機確認が必要） --></p>
+<h2>弥生（Misoca）とマネーフォワード クラウド請求書、どちらで回すか</h2>
+<p>手順1〜5はどちらでも組み立てられます。違いは会計との接続です。</p>
+<p>弥生は、請求書専用サービスのMisocaと「やよいの青色申告 オンライン」を連携させる構成です。請求日と金額が掛売上仕訳として送信され、自動取込・自動仕訳の対象になります。マネーフォワードは、クラウド請求書とクラウド確定申告の連携で売掛金仕訳を自動作成します。インボイスと電子帳簿保存法への対応は公式に明記されており、メール送信時にクラウドBoxへ保存することもできます。</p>
+<p>判断軸は次の2点です。</p>
+<ul>
+<li><strong>請求書中心で運用し、会計はやよいの青色申告 オンラインで固める場合はMisoca。</strong> 請求書専用サービスとして単体でも回せます。</li>
+<li><strong>請求・送付・保存・仕訳を同一基盤にまとめたい場合はマネーフォワード。</strong> 手順4と5を別々のツールで管理せずに済みます。</li>
+</ul>
+<p>迷ったら、二重入力が残っている場所で決めてください。作成そのものならMisoca、保存・仕訳までのつなぎ目ならマネーフォワードです。</p>
+<p>料金や機能の詳細な比較は <a href="accounting-comparison.html">弥生とマネーフォワード、個人事業主はどちらを選ぶ？</a> にまとめています。</p>
+<p>会計側までつなぐ前提なら、確定申告ソフト側の条件も先に確かめてください。広告：<a href="https://px.a8.net/svt/ejp?a8mat=4BABTF+1R3YWI+4JGQ+C3J0H" rel="sponsored nofollow">マネーフォワード クラウド確定申告の公式案内で1か月無料体験の条件を確認する</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BABTF+1R3YWI+4JGQ+C3J0H" alt="">（カード登録不要）</p>
+<h2>無料体験で確認すること</h2>
+<p>機能一覧を見比べるより、自分の定型請求を1通、実際に最後まで通すほうが差は見えます。次の順で試してください。</p>
+<ol>
+<li><strong>取引先・品目を登録する</strong>（取引先1社、品目2〜3件）。支払条件や消費税区分が保持されるか。</li>
+<li><strong>複製する。</strong> 翌月分を複製し、日付と数量だけ直せば完成するか。</li>
+<li><strong>送付する。</strong> 自分宛てに送り、宛名・件名・本文の定型文が崩れないか。</li>
+<li><strong>保存を確認する。</strong> 取引日・金額・取引先で検索できる状態で保存されるか。</li>
+<li><strong>仕訳連携を確認する。</strong> 請求日と金額が売掛金・掛売上の仕訳として入り、勘定科目が運用と合うか。</li>
+</ol>
+<p>最後にインボイス記載事項6つの充足も確認します。手入力で補う箇所が残る工程が、短縮しきれない部分です。</p>
+<p>試す際の条件は両社で形が違います（いずれも2026-12-13に公式ページで確認）。</p>
+<ul>
+<li><strong>マネーフォワード クラウド請求書</strong>：1ヶ月間の無料トライアルがあり、個人の場合はパーソナルプラン相当の機能を使えます。クレジットカード不要で、期間終了後に自動で有償契約へ移行することはありません。ただしトライアル中は請求書等の郵送、カード決済、デジタルインボイス送信、31件以上のメール送信など一部機能が使えません。</li>
+<li><strong>Misoca</strong>：請求書作成が月10通までの無料プランがあります。申込は「無料体験」プランから入り、無料体験期間の終了後に自動で無料プランへ切り替わる仕組みです。有料プラン（年契約のプラン15・100・1000）は初年度無償キャンペーンの対象で、2027年3月31日までの申込分が対象、自動更新の決済方法として口座振替またはクレジットカード情報の登録が必要です。<!-- 要確認: Misoca無料体験プランの期間と、無料体験申込時のクレジットカード登録要否（弥生公式の料金ページに期間とカード要否の明記が見当たらず、申込画面での確認が必要） --></li>
+</ul>
+<p>確認項目を一覧で持っておきたい場合は、<a href="accounting-software-trial-checklist.html">会計ソフト無料体験の比較チェックリスト</a> を使ってください。</p>
+<p>弥生側で回すなら、料金と申込条件を公式で確かめてから定型請求を登録してください。広告：<a href="https://px.a8.net/svt/ejp?a8mat=4BABTF+1NJD9U+35XE+5ZEMP" rel="sponsored nofollow">弥生の公式案内で料金と申込条件を確認する</a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BABTF+1NJD9U+35XE+5ZEMP" alt=""></p>
+<h2>まとめ</h2>
+<p>請求書作成の時間は、入力を速くしてもあまり減りません。取引先、品目、金額、送付履歴、仕訳といった同じ情報を二度入力する工程をなくすことです。マスタ登録から複製、送付と保存の一体化、仕訳連携までを一本につなげられれば、30分の短縮は現実的な範囲に入ります。サービス選びも、つなぎ目の手作業がどこに残るかで判断してください。</p>
+<h2>公式情報</h2>
+<ul>
+<li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6625.htm">国税庁 No.6625 適格請求書等の記載事項</a></li>
+<li><a href="https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/01-09.pdf">国税庁 インボイスQ&amp;A（端数処理 問57）</a></li>
+<li><a href="https://www.nta.go.jp/law/joho-zeikaishaku/sonota/jirei/r0807denshi/02.htm">国税庁 電子帳簿保存法一問一答【電子取引関係】</a></li>
+<li><a href="https://biz.moneyforward.com/invoice/faq/">マネーフォワード クラウド請求書 FAQ</a></li>
+<li><a href="https://biz.moneyforward.com/support/invoice/guide/document02/do16.html">マネーフォワード 帳票の複製・変換方法</a></li>
+<li><a href="https://biz.moneyforward.com/support/invoice/faq/plan/p10.html">マネーフォワード プランごとに利用できる機能</a></li>
+<li><a href="https://biz.moneyforward.com/support/invoice/guide/document-send/doc01.html">マネーフォワード 帳票をメール送信する方法</a></li>
+<li><a href="https://www.yayoi-kk.co.jp/seikyusho/">弥生 Misoca</a></li>
+<li><a href="https://www.yayoi-kk.co.jp/seikyusho/function/invoice/">弥生 Misoca インボイス・電子保存機能</a></li>
+<li><a href="https://www.yayoi-kk.co.jp/users/misoca/beginner/guide/">弥生 はじめてのMisocaご利用ガイド</a></li>
+<li><a href="https://www.yayoi-kk.co.jp/lp/aoiro-ol-misoca/">弥生 やよいの青色申告 オンライン×Misoca</a></li>
+<li><a href="https://support.yayoi-kk.co.jp/subcontents.html?page_id=22148">弥生 Misoca 請求書の自動作成予約</a></li>
+<li><a href="https://support.yayoi-kk.co.jp/faq_Subcontents.html?page_id=26741">弥生 Misocaは電子帳簿保存法に対応していますか？（スマート証憑管理連携・プラン条件）</a>（2026-12-13確認）</li>
+<li><a href="https://support.yayoi-kk.co.jp/subcontents.html?page_id=27407">弥生 見積書・納品書・請求書をスマート証憑管理に保管する</a>（2026-12-13確認）</li>
+<li><a href="https://www.yayoi-kk.co.jp/products/smart/shohyokanri/">弥生 スマート証憑管理（Misoca無料プラン含む対象製品・基本機能は追加費用なし）</a>（2026-12-13確認）</li>
+<li><a href="https://www.yayoi-kk.co.jp/seikyusho/price/">弥生 Misoca 料金プラン（無料プラン月10通・無料体験から無料プランへ自動切替・初年度無償キャンペーン条件）</a>（2026-12-13確認）</li>
+<li><a href="https://biz.moneyforward.com/invoice/price/individual/">マネーフォワード クラウド請求書 個人事業主向け料金プラン（1ヶ月無料トライアル・クレジットカード不要）</a>（2026-12-13確認）</li>
+<li><a href="https://biz.moneyforward.com/support/plan/guide/p008.html">マネーフォワード 1ヶ月無料トライアルについて（個人はパーソナルプラン相当・自動移行なし）</a>（2026-12-13確認）</li>
+</ul>
+<h2>次に読む</h2>
+<div class="related-links">
+<a href="accounting-comparison.html">弥生とマネーフォワード、個人事業主はどちらを選ぶ？ →</a>
+<a href="receipt-bookkeeping-workflow.html">領収書・請求書の保存手順 →</a>
+</div>
+</main>
+<footer>
+<p>© 2026 しごと道具帖</p>
+<nav>
+<a href="../index.html">ホーム</a>
+<a href="../about.html">運営方針</a>
+<a href="../privacy.html">プライバシー</a>
+</nav>
+</footer>
+<div class="ad-note">広告：この記事にはアフィリエイト広告が含まれています。リンク経由で申込みがあると、当サイトが報酬を受け取る場合があります。</div>
+</body>
+</html>
