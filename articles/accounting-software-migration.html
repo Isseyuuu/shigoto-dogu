@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>会計ソフトの乗り換え・データ移行手順｜年末年始の切替と、弥生・マネーフォワード間の注意点｜しごと道具帖</title>
+<meta name="description" content="会計ソフトの乗り換えは年末年始が最適。弥生とマネーフォワード間で移せるもの・移せないもの、開始残高とマスタの移行手順を公式情報で解説します。">
+<meta name="theme-color" content="#174c3a">
+<link rel="canonical" href="https://isseyuuu.github.io/shigoto-dogu/articles/accounting-software-migration.html">
+<link rel="icon" href="../assets/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="しごと道具帖">
+<meta property="og:title" content="会計ソフトの乗り換え・データ移行手順｜年末年始の切替と、弥生・マネーフォワード間の注意点｜しごと道具帖">
+<meta property="og:description" content="会計ソフトの乗り換えは年末年始が最適。弥生とマネーフォワード間で移せるもの・移せないもの、開始残高とマスタの移行手順を公式情報で解説します。">
+<meta property="og:url" content="https://isseyuuu.github.io/shigoto-dogu/articles/accounting-software-migration.html">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "会計ソフトの乗り換え・データ移行手順｜年末年始の切替と、弥生・マネーフォワード間の注意点",
+      "description": "会計ソフトの乗り換えは年末年始が最適。弥生とマネーフォワード間で移せるもの・移せないもの、開始残高とマスタの移行手順を公式情報で解説します。",
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "author": {
+        "@type": "Organization",
+        "name": "しごと道具帖編集部"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "しごと道具帖編集部"
+      },
+      "mainEntityOfPage": "https://isseyuuu.github.io/shigoto-dogu/articles/accounting-software-migration.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://isseyuuu.github.io/shigoto-dogu/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "会計ソフトの乗り換え",
+          "item": "https://isseyuuu.github.io/shigoto-dogu/articles/accounting-software-migration.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+<header class="site-header">
+<a class="logo" href="../index.html">しごと道具帖</a>
+<nav>
+<a href="../index.html#articles">仕事道具</a>
+<a href="../articles/accounting-comparison.html">会計ソフト比較</a>
+<a href="../about.html">運営方針</a>
+<a href="../privacy.html">プライバシー</a>
+</nav>
+</header>
+<nav class="breadcrumb" aria-label="パンくずリスト">
+<ol>
+<li><a href="../index.html">ホーム</a></li>
+<li aria-current="page">会計ソフトの乗り換え</li>
+</ol>
+</nav>
+<main class="article" id="main">
+<p class="eyebrow">会計ソフトの乗り換え</p>
+<h1>会計ソフトの乗り換え・データ移行手順｜年末年始の切替と、弥生・マネーフォワード間の注意点</h1>
+<p>本記事は広告(アフィリエイト)を含みます</p>
+<p class="meta">公開・最終更新：2026年12月13日　公式情報確認済み</p>
+<p>先に結論を書く。<strong>切替は1月1日開始が基本。ただし、前年分の確定申告が終わるまで旧ソフトは解約しない。</strong></p>
+<p>理由は2つある。年度の区切りで仕訳をきれいに分けられること、そして前年の期末残高をそのまま新ソフトの開始残高に置けることだ。移すのは開始残高と必要なマスタ類で、前年分の仕訳は無理に移さない。これがこの記事の判断基準になる。</p>
+<p>対象は、やよいの青色申告 オンラインとマネーフォワード クラウド確定申告のどちらかを使っていて、もう一方への乗り換えを考えている個人事業主・フリーランスだ。</p>
+
+<h2>なぜ年末年始に切り替えるのか</h2>
+<p>個人事業主の帳簿は暦年（1月〜12月）で区切るのが基本だ。そのため年の途中で乗り換えると、次の3つが面倒になる。</p>
+<ol>
+<li><strong>仕訳が2つのソフトに分断される。</strong> 年間の数字を見るのにソフトを行き来し、確定申告では両方のデータを突き合わせて集計し直すことになる。</li>
+<li><strong>開始残高の置き場所が中途半端になる。</strong> 年の途中では、新ソフトの期首に置くべき数字が「前年の期末残高」と「切替時点までの動き」に割れる。年初なら、前年期末残高＝新ソフトの開始残高で済む。</li>
+<li><strong>二重入力や按分が出やすい。</strong> 切替月の取引をどちらに入れるか、カード明細の締め日をまたいだ分をどう分けるか。こうした判断が増える。</li>
+</ol>
+<p>年初開始なら、この3つはほぼ発生しない。旧ソフトには前年分の帳簿が丸ごと残り、新ソフトには新年分だけが入る。データ移行の範囲も、過去の仕訳全部ではなく<strong>開始残高と必要なマスタ類</strong>に絞れる。</p>
+<h2>移せるもの・移せないもの</h2>
+<p>2社の間の移行には<strong>非対称性</strong>がある。先に用語を分けておくと、「弥生会計」はやよいの青色申告 オンラインとは別製品の名称で、公式の移行対応の書き分けはここが肝になる。確認できた範囲は次のとおり。</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th scope="col">項目</th><th scope="col">マネーフォワード → 弥生</th><th scope="col">弥生 → マネーフォワード</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">仕訳</th><td>MFは仕訳を弥生インポート形式で出力できる。弥生側は同形式に従うCSV/テキストを取り込める公式案内がある。ただし、そのまま取り込めるかは公式には明記されていない。<!-- 要確認: MF出力ファイルがやよいの青色申告 オンラインでそのまま取り込めるかは実機確認が必要 --></td><td>弥生は取引データをテキスト出力できる。ただしMF公式一覧では「やよいの青色申告」との移行は未対応（2025-05-07更新）</td></tr>
+<tr><th scope="row">勘定科目</th><td>弥生側のインポート時に、未登録科目を「変換」「新規追加」「登録対象外」から選ぶ</td><td>MFの公式一覧で勘定科目インポートに対応しているのは「弥生会計」。「やよいの青色申告」は未対応</td></tr>
+<tr><th scope="row">開始残高（期首残高）</th><td>MF公式の移行エクスポート対象は仕訳のみで開始残高は出力できない。弥生側で「残高の設定」に手入力するか、期末残高から弥生インポート形式の期首残高ファイルを作って取り込む</td><td>弥生側で期首残高をテキスト出力できる。MF側は開始残高をCSVで取り込める</td></tr>
+<tr><th scope="row">固定資産</th><td>移行できない。手で登録し直す</td><td>移行できない。手で登録し直す</td></tr>
+<tr><th scope="row">取引先</th><td>MFの取引先一覧はCSVで出力できるが、弥生側に取引先マスタのインポート案内はない（「取引先の設定」で手入力）</td><td>MFの取引先一覧はCSVで取り込めるが、弥生側に取引先マスタのエクスポート案内はない（手入力またはCSV自作）</td></tr>
+<tr><th scope="row">銀行・カード連携、自動仕訳ルール</th><td>公式の移行対象に含まれない。移行先で再設定する</td><td>公式の移行対象に含まれない。移行先で再設定する</td></tr>
+</tbody>
+</table>
+</div>
+<!-- 要確認: やよいの青色申告 オンラインのエクスポート（テキスト）がマネーフォワードの仕訳インポートでそのまま取り込めるか、列加工の要否 -->
+<p>（マネーフォワード公式では「やよいの青色申告」との移行は未対応と明記され、加工可否は公式明記がないため実機確認が必要）</p>
+<p>移行先が弥生なら、申込条件と料金を公式で確かめてから切り替え日を決めてください。広告：<a href="https://px.a8.net/svt/ejp?a8mat=4BABTF+1NJD9U+35XE+5ZEMP" rel="sponsored nofollow">弥生の公式案内で料金と申込条件を確認する</a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BABTF+1NJD9U+35XE+5ZEMP" alt=""></p>
+<p>実務上効いてくるのは次の3点だ。</p>
+<ul>
+<li><strong>固定資産は、どちらに移るにしても手登録になる。</strong> 弥生では固定資産情報はエクスポートに含まれずインポートもできない。マネーフォワードもCSV取込はできず手動登録の案内だ。資産の一覧を手元に控えておく。</li>
+<li><strong>「弥生会計」への対応と「やよいの青色申告」への対応は別物。</strong> マネーフォワードの公式一覧では、弥生会計とはインポート・エクスポートの両方に対応している。一方、やよいの青色申告との移行は未対応と明記されている。名前が似ているので、ここは読み違えやすい。</li>
+<li><strong>連携とルールは持ち越せない。</strong> 両社の公式移行対象は勘定科目・開始残高（期首残高）・仕訳（取引データ）までで、銀行・カード連携や自動仕訳ルールは含まれない。年初の入力が始まる前に、口座・カードの連携と自動仕訳のルールを作り直す時間を確保しておく。</li>
+</ul>
+<h2>手順①：マネーフォワード → 弥生</h2>
+<p>1月開始を前提に、実作業の順で書く。</p>
+<p><strong>1. 前年分の決算を、まずマネーフォワード側で固める。</strong>開始残高は前年の期末残高なので、決算整理前の数字は仮の値になる。仮で始めるなら、あとで差し替える前提になる。</p>
+<p><strong>2. 仕訳を出力する。</strong>マネーフォワードには、登録済み仕訳を弥生会計フォーマット（弥生インポート形式）で出力できる機能がある（各種設定の他社ソフトデータの移行）。仕訳帳画面からはPDF・CSV・MF形式でも出力できる。</p>
+<p>ただし公式案内では、無償利用状態ではCSV出力が使えない。出力が要る作業は、有償プランのうちに済ませておく。</p>
+<p>ここで、新年から使う弥生側に過去の仕訳まで入れる必要があるかを考えてほしい。前年分をマネーフォワードで申告し、旧データはそちらに残すのであれば、移すのは開始残高だけで足りる。過去仕訳を新ソフトで参照したい事情があるときだけ、仕訳の移行を検討する。</p>
+<!-- 要確認: マネーフォワードの「弥生会計フォーマット（弥生インポート形式）」出力がやよいの青色申告 オンラインの弥生データのインポートでそのまま取り込めるか -->
+<p>（マネーフォワード公式の保証範囲は「弥生会計」へのインポートまでで、税区分の記述など形式の一致は実機確認が必要）</p>
+<p><strong>3. 弥生側で開始残高を用意する。</strong>弥生のインポートは、弥生インポート形式に従っていれば、他社ソフトの取引データ・期首残高データもCSVまたはテキストから取り込める。ただしマネーフォワード公式の移行エクスポート対象は仕訳のみで、開始残高は出力できない。期首残高は、弥生の「残高の設定」画面で手入力するか、マネーフォワード側の期末残高をもとに弥生インポート形式（期首日・勘定科目名・貸借区分・補助科目名・部門・前期繰越残高の列仕様が公式公開されている）のファイルを作って取り込む。件数が少なければ手入力が早い。</p>
+<p><strong>4. インポート時の科目の扱いを決める。</strong>弥生側に未登録の勘定科目があると、次の3つから選ぶ。</p>
+<ul>
+<li>登録済み科目への変換</li>
+<li>新規追加</li>
+<li>登録対象外</li>
+</ul>
+<p><strong>「登録対象外」にした科目の取引は取り込まれない。</strong> 取りこぼしの典型なので、科目の対応表を先に作っておくと事故が減る。</p>
+<p><strong>5. 固定資産を登録し直す。</strong>期首残高をインポートする場合は、固定資産の科目を「登録対象外」にしておき、インポート後に固定資産登録から入れる、という弥生の案内に従う。</p>
+<p><strong>6. 取引先などのマスタと連携を整える。</strong>弥生側の「取引先の設定」は追加・編集・並べ替え・削除・非表示のみが公式案内で、取引先マスタのインポート／エクスポート案内はない。取引先名を手入力する前提で組む。</p>
+<h2>手順②：弥生 → マネーフォワード</h2>
+<p>こちらは、<strong>公式一覧で「やよいの青色申告」との移行が未対応</strong>と書かれている点が出発点になる。「そのまま取り込めると案内されていない」という意味で、CSV加工を前提に組む。</p>
+<p><strong>1. 弥生の「高度な機能＞弥生データのエクスポート」で出力する。</strong>期首残高と取引データをテキストファイルで出力できる。想定用途はデスクトップ版弥生会計等への取込と表計算ソフトでの利用で、開いて加工する使い方は公式に想定されている。</p>
+<p><strong>2. 開始残高をマネーフォワードのCSV形式に合わせる。</strong>マネーフォワードの開始残高は、「各種設定＞開始残高」で期首時点の資産・負債・資本の残高を入力できる。CSVでも登録・編集できるが、方式は<strong>マネーフォワードからCSVをダウンロードして編集し、取り込む</strong>形になる。弥生のファイルをそのまま流し込むのではなく、ダウンロードしたCSVの列に弥生の残高を転記するのが堅実だ。</p>
+<p><strong>3. 仕訳が必要な場合も、CSV加工を前提にする。</strong>仕訳帳画面にはCSVインポートがある。ただし、弥生のテキストファイルがそのまま通るかは公式には明記されていない<!-- 要確認: 列加工の要否を含め実機確認が必要 -->。1月開始で前年分を弥生で申告するなら、仕訳は移さず、開始残高だけをマネーフォワードに入れるのが最短ルートになる。</p>
+<p><strong>4. 取引先を移す。</strong>取引先は、「各種設定＞取引先一覧」でエクスポートしたCSVを編集してインポートできる。項目は取引先名・検索キー・表示設定・登録番号・法人番号だ。弥生側には取引先マスタのエクスポート案内がないため、取引先名を見ながらマネーフォワードの取引先CSVの項目（取引先名・検索キー・表示設定・登録番号・法人番号）に合わせて入力する作業が残る。固定資産は両社とも手登録が前提なので、減価償却の履歴がある場合は台帳を見ながら登録し直すことになる。銀行・カード連携や自動仕訳ルールは両社の公式移行対象に含まれないので、移行先で再設定する。</p>
+<h2>切替前後のチェック</h2>
+<ul>
+<li><strong>残高の一致</strong>：前期末の試算表と移行先の期首残高を、合計ではなく科目ごとに突き合わせる。</li>
+<li><strong>科目変換の取りこぼし</strong>：対応する科目がない取引は登録対象外となり取り込まれない。取込後は件数と金額を元データと照らす。</li>
+<li><strong>重複インポート</strong>：弥生のインポートは、同じファイルで再実行すると重複して取り込まれる。エラーが出たときは、一度取り込まれた分を確認してから、修正したファイルで再度実行しよう。</li>
+<li><strong>旧データの保存と解約タイミング</strong>：2社で扱いが違う。弥生は解約後にデータを参照できず、再契約しても引き継げない。マネーフォワードは解約後も仕訳は削除されず閲覧できるが、50件を超える仕訳登録やCSVエクスポートはできなくなる。弥生を先に解約すると見返す手段がなくなるので、必要な帳簿はPDFやCSVで保存してから手続きしたい。</li>
+</ul>
+<p>移行先そのものをまだ決めていないなら、<a href="accounting-comparison.html">弥生とマネーフォワードの比較記事</a>で2社の違いを先に確かめてください。年末年始の切替は、決めるのが遅れるほど開始残高の準備が圧迫されます。移行先は決まっているが、いきなり本番にするのが不安なら、<a href="accounting-software-trial-checklist.html">無料体験チェックリスト</a>で試すときの確認項目を先に押さえておくとよい。</p>
+<p>移行先がマネーフォワードなら、本番前に無料体験で開始残高の入力だけ試してください。広告：<a href="https://px.a8.net/svt/ejp?a8mat=4BABTF+1R3YWI+4JGQ+C3J0H" rel="sponsored nofollow">マネーフォワード クラウド確定申告の公式案内で1か月無料体験の条件を確認する</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BABTF+1R3YWI+4JGQ+C3J0H" alt="">（カード登録不要）</p>
+<h2>まとめ</h2>
+<ol>
+<li><strong>12月</strong>：移行先を試し、開始残高の入力や取引先CSVの取込、連携設定を試す。</li>
+<li><strong>1月</strong>：新しいソフトで記帳を始める。</li>
+<li><strong>前年分の申告後</strong>：旧ソフトのデータを保存し、問題がなければ解約する。</li>
+</ol>
+<p>特に弥生は解約後にデータを参照できないため、解約は最後に回すのが安全だ。</p>
+<h2>公式情報</h2>
+<ul>
+<li>弥生「弥生データのエクスポート」 <a href="https://support.yayoi-kk.co.jp/product/account-online/export_m_01.html?grade_id=Blue">https://support.yayoi-kk.co.jp/product/account-online/export_m_01.html?grade_id=Blue</a></li>
+<li>弥生「弥生データのインポート」 <a href="https://support.yayoi-kk.co.jp/product/account-online/import_m_01.html?grade_id=Blue">https://support.yayoi-kk.co.jp/product/account-online/import_m_01.html?grade_id=Blue</a></li>
+<li>弥生「やよいの青色申告 オンライン」料金プラン（解約後のデータ参照不可・再契約で引継ぎ不可） <a href="https://www.yayoi-kk.co.jp/shinkoku/aoiroshinkoku/price/">https://www.yayoi-kk.co.jp/shinkoku/aoiroshinkoku/price/</a></li>
+<li>マネーフォワード「移行に対応している他社ソフトを確認できる一覧はありますか？」（2025-05-07更新、弥生会計は両対応／やよいの青色申告は未対応） <a href="https://biz.moneyforward.com/support/tax-return/faq/migration/m05.html">https://biz.moneyforward.com/support/tax-return/faq/migration/m05.html</a></li>
+<li>マネーフォワード「弥生会計の仕訳エクスポート」 <a href="https://biz.moneyforward.com/support/tax-return/guide/data02/dat09.html">https://biz.moneyforward.com/support/tax-return/guide/data02/dat09.html</a></li>
+<li>マネーフォワード「開始残高」画面の使い方 <a href="https://biz.moneyforward.com/support/tax-return/guide/office02/of04.html">https://biz.moneyforward.com/support/tax-return/guide/office02/of04.html</a></li>
+<li>マネーフォワード「仕訳帳」画面の使い方 <a href="https://biz.moneyforward.com/support/tax-return/guide/books2/bo01.html">https://biz.moneyforward.com/support/tax-return/guide/books2/bo01.html</a></li>
+<li>マネーフォワード「取引先」をインポートする <a href="https://biz.moneyforward.com/support/tax-return/guide/office02/of17.html">https://biz.moneyforward.com/support/tax-return/guide/office02/of17.html</a></li>
+<li>マネーフォワード「契約中の有償プランを解約すると、仕訳は削除されますか？」 <a href="https://biz.moneyforward.com/support/tax-return/faq/plan/pl07.html">https://biz.moneyforward.com/support/tax-return/faq/plan/pl07.html</a></li>
+<li>マネーフォワード「Macの青色申告」からのデータ移行（固定資産はCSVインポート不可・手動登録） <a href="https://biz.moneyforward.com/support/tax-return/guide/date02/mac_aoiro_siwake-1.html">https://biz.moneyforward.com/support/tax-return/guide/date02/mac_aoiro_siwake-1.html</a></li>
+<li>弥生「インポートデータの記述形式」（やよいの青色申告 オンライン、取引データ・期首残高データの列仕様） <a href="https://support.yayoi-kk.co.jp/faq_Subcontents.html?page_id=27183">https://support.yayoi-kk.co.jp/faq_Subcontents.html?page_id=27183</a> （2026-12-13確認）</li>
+<li>弥生「取引先の設定」（追加・編集・並べ替え・削除・非表示のみ案内） <a href="https://support.yayoi-kk.co.jp/product/account-online/torihikisaki_setting_m_01.html">https://support.yayoi-kk.co.jp/product/account-online/torihikisaki_setting_m_01.html</a> （2026-12-13確認）</li>
+<li>弥生「残高の設定」（期首残高の手入力） <a href="https://support.yayoi-kk.co.jp/product/account-online/zandaka_setting_m_01_a.html">https://support.yayoi-kk.co.jp/product/account-online/zandaka_setting_m_01_a.html</a> （2026-12-13確認）</li>
+<li>マネーフォワード「弥生会計の仕訳インポート」（弥生会計から弥生インポート形式CSVを取り込む手順） <a href="https://biz.moneyforward.com/support/tax-return/guide/date02/da01.html">https://biz.moneyforward.com/support/tax-return/guide/date02/da01.html</a> （2026-12-13確認）</li>
+</ul>
+<h2>次に読む</h2>
+<div class="related-links">
+<a href="accounting-comparison.html">弥生とマネーフォワード、個人事業主はどちらを選ぶ？ →</a>
+<a href="accounting-software-trial-checklist.html">無料体験を30分で比較する7項目 →</a>
+</div>
+</main>
+<footer>
+<p>© 2026 しごと道具帖</p>
+<nav>
+<a href="../index.html">ホーム</a>
+<a href="../about.html">運営方針</a>
+<a href="../privacy.html">プライバシー</a>
+</nav>
+</footer>
+<div class="ad-note">広告：この記事にはアフィリエイト広告が含まれています。リンク経由で申込みがあると、当サイトが報酬を受け取る場合があります。</div>
+</body>
+</html>
