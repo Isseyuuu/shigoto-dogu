@@ -73,6 +73,7 @@ h1,h2,h3,p{margin:0}h1,h2,h3,.logo,.hero-words{font-family:var(--serif);font-wei
 .hero-words{font-size:clamp(30px,min(3.6vw,5.4svh),50px)}
 .progress{position:fixed;inset:0 0 auto;height:3px;z-index:15;background:var(--link);transform:scaleX(var(--read,0));transform-origin:left}
 .breadcrumb ol{display:flex;flex-wrap:wrap;gap:var(--s2);list-style:none;max-width:calc(var(--measure) + var(--s4)*2);margin:0 auto;padding:var(--s4) var(--s4) 0;font-size:13px;color:var(--sub)}
+.breadcrumb:not(:has(ol)){max-width:calc(var(--measure) + var(--s4)*2);margin:0 auto;padding:var(--s4) var(--s4) 0;font-size:13px;color:var(--sub)}
 .breadcrumb li+li::before{content:"/";margin-right:var(--s2)}
 .article{max-width:calc(var(--measure) + var(--s4)*2);margin:0 auto;padding:var(--s5) var(--s4) var(--s9)}
 .article h1{font-size:clamp(28px,4vw,40px);margin:var(--s2) 0 var(--s4)}
@@ -100,3 +101,29 @@ th,td{border-bottom:1px solid var(--rule);padding:var(--s3);text-align:left;vert
 .more{grid-template-columns:1fr}.detail-hero{height:60svh;min-height:460px}.hero-title{right:20px;top:112px;gap:var(--s3)}.hero-words{font-size:29px}.breadcrumb ol{padding:var(--s3) 20px 0}.article{padding:var(--s4) 20px var(--s8)}}
 @media(max-height:620px){.steps li,.steps-in h2{position:static}.steps li+li{margin-top:var(--s4)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.steps li,.steps-in h2{position:static}.steps li+li{margin-top:var(--s4)}}
+/* 比較・手順の部品 */
+.lead{font-size:18px}.source-note{font-size:14px;color:var(--sub);line-height:1.9}
+.tag{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--link)}
+.article .button,.product-button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:var(--s2) var(--s4);background:var(--ink);color:var(--slip);font-weight:700;line-height:1.6;text-decoration:none;transition:background .2s}.article .button:hover,.product-button:hover{background:var(--link)}
+.summary-box,.cta,.toc,.checklist,.note-box,.archive-notice{margin:var(--s5) 0;padding:var(--s5);background:var(--slip);border:1px solid var(--rule)}
+.note-box,.archive-notice{border-left:3px solid var(--link)}.cta{border-top:3px solid var(--link)}
+.article .cta h2,.article .summary-box h2{margin-top:0;padding-top:0;border-top:0}.article .cta>:last-child,.article .note-box>:last-child,.article .archive-notice>:last-child,.article .summary-box>:last-child{margin-bottom:0}.article .cta p.tag{margin-bottom:var(--s1)}
+.recommend-grid,.ad-options,.purchase-path{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);margin:var(--s4) 0}.ad-options.single-card{grid-template-columns:minmax(0,420px);justify-content:center}
+.recommend-card,.ad-card,.purchase-path article{min-width:0;padding:var(--s4);background:var(--paper);border:1px solid var(--rule)}
+.article .recommend-card h3,.article .purchase-path h3{margin:var(--s1) 0 var(--s2)}.article .recommend-card p,.article .purchase-path p{margin-bottom:var(--s2);font-size:15px;line-height:1.85}.purchase-path span{font-size:13px;letter-spacing:.08em;color:var(--link)}
+.ad-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--s3);text-align:center;line-height:1.7}.ad-card small{color:var(--sub);font-size:13px}
+.product-image-link{display:block;padding:var(--s2)}
+.checklist{display:grid;gap:var(--s1)}.checklist label{display:flex;gap:var(--s3);align-items:flex-start;min-height:44px;padding:var(--s2) 0;line-height:1.7}.checklist input{flex:none;width:20px;height:20px;margin:4px 0 0;accent-color:var(--link)}
+.toc ol,.toc ul{margin:var(--s2) 0 0}.toc a{display:inline-block;padding:var(--s1) 0}
+.article .steps{list-style:decimal;counter-reset:none;padding:0 0 0 1.6em}.article .steps li{position:static;min-height:0;margin:0 0 var(--s3);padding:0 0 0 var(--s2);background:none;border:0;box-shadow:none;transform:none}.article .steps li::before{content:none}.article .steps li::marker{color:var(--link);font-weight:700}
+.cross-list{list-style:none;padding:0;border-top:1px solid var(--rule)}.article .cross-list li{position:relative;margin:0;padding:var(--s3) 0 var(--s3) var(--s5);border-bottom:1px solid var(--rule)}.cross-list li::before{content:"×";position:absolute;left:var(--s1);color:var(--link);font-weight:700}
+.source-list{font-size:15px}ul.source-list{padding-left:1.4em}
+.article details{border-bottom:1px solid var(--rule)}.article summary{padding:var(--s3) 0;min-height:44px;font-weight:700;cursor:pointer}
+.code-sample{margin:var(--s4) 0;padding:var(--s4);overflow-x:auto;background:var(--night);color:var(--text)}.code-sample code{font-size:14px;white-space:nowrap}
+.fact-strip{display:grid;grid-template-columns:repeat(3,1fr);margin:var(--s5) 0;border-block:1px solid var(--rule);text-align:center}.fact-strip>div{padding:var(--s4) var(--s2)}.fact-strip strong{display:block;font-family:var(--serif);font-size:28px;font-weight:500;line-height:1.5}.fact-strip span{font-size:13px;color:var(--sub)}
+.gear-list article{display:grid;grid-template-columns:84px 1fr;gap:var(--s3);padding:var(--s4) 0;border-bottom:1px solid var(--rule)}.article .gear-list h3{margin:0 0 var(--s1)}.article .gear-list p{margin:0;font-size:15px}.priority{font-size:13px;font-weight:700;color:var(--link)}
+.race-flow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:var(--s3);margin:var(--s4) 0;padding:var(--s4);background:var(--night);color:var(--text)}.race-flow strong{font-family:var(--serif);font-size:32px;color:var(--gold)}
+.article-visual{margin:var(--s5) 0}.article-visual img{width:100%;aspect-ratio:3/2;object-fit:cover}.article-visual figcaption{padding-top:var(--s2);font-size:13px;color:var(--sub)}
+tbody th{min-width:6.6em}
+caption{padding:var(--s2) 0;font-size:13px;text-align:left;color:var(--sub)}
+@media(max-width:720px){.breadcrumb:not(:has(ol)){padding:var(--s3) 20px 0}.recommend-grid,.ad-options,.purchase-path{grid-template-columns:1fr}.summary-box,.cta,.toc,.checklist,.note-box,.archive-notice{padding:var(--s4) 20px}.gear-list article{grid-template-columns:1fr;gap:var(--s1)}}
