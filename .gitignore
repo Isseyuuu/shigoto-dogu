@@ -2,3 +2,9 @@
 note/
 __pycache__/
 output/
+
+# 内部資料。正本は非公開の affiliate-ops/sites/shigoto-dogu/。公開リポジトリに入れない
+/CLAUDE.md
+/HANDOFF.md
+/LAUNCH.md
+/content-plan.csv
