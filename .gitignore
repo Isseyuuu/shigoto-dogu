@@ -9,5 +9,5 @@ output/
 /LAUNCH.md
 /content-plan.csv
 
-# 公開前の点検(scripts/check_public.py)で使う、非公開の言葉の一覧
-/.private-words
+# 公開前の点検(.githooks/check_public.py)で使う、非公開の言葉の一覧
+*private-words*

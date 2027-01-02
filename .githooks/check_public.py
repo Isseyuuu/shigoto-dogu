@@ -1,12 +1,12 @@
 """公開リポジトリに、内部資料・認証情報・個人情報が混ざっていないか調べる。標準ライブラリだけで動く。
 
 使い方:
-  python scripts/check_public.py            今の全ファイル(CI 用)
-  python scripts/check_public.py --staged   コミットする内容(pre-commit)
-  python scripts/check_public.py --push     送るコミットすべて(pre-push。標準入力は Git が渡す)
+  python .githooks/check_public.py            今の全ファイル(CI 用)
+  python .githooks/check_public.py --staged   コミットする内容(pre-commit)
+  python .githooks/check_public.py --push     送るコミットすべて(pre-push。標準入力は Git が渡す)
 
-氏名など、ここに書けない言葉は `.private-words`(1行に1つ。Git の管理外)に置くと一緒に調べる。
-見つけた中身は画面に出さず、ファイル名・行番号・種類だけを出す。
+氏名など、ここに書けない言葉は `.git/private-words`(1行に1つ)に置くと一緒に調べる。.git の中は送信されない。
+見つけた中身は画面に出さず、ファイル名・行番号・種類だけを出す。名前自体に含まれるときは、名前も伏せる。
 """
 import fnmatch
 import re
@@ -17,7 +17,7 @@ from pathlib import Path
 # 内部資料の名前。正本は非公開の affiliate-ops に置く
 NAMES = ["CLAUDE*.md", "AGENTS.md", "HANDOFF*.md", "LAUNCH.md", "FROM_CODEX*.md", "FACTCHECK*.md",
          "VERIFIED_FACTS*.md", "content-plan*.csv", ".env", ".env.*", "*.key", "*.pem", "*.p12",
-         "*.patch", "*.bundle", ".private-words", "credentials*.json", "life_file.txt"]
+         "*.patch", "*.bundle", "*private-words*", "credentials*.json", "life_file.txt"]
 DIRS = {"note", "note-monetization", "drafts", "decisions", "inbox", "reports", "status"}
 ALLOWED = {".env.example"}
 
@@ -40,15 +40,21 @@ def git(*args):
 
 
 def words():
-    path = Path(git("rev-parse", "--show-toplevel").decode("utf-8").strip()) / ".private-words"
-    if not path.exists():
-        return []
-    return [w.strip() for w in path.read_text(encoding="utf-8-sig").splitlines() if w.strip()]
+    top = Path(git("rev-parse", "--show-toplevel").decode("utf-8").strip())
+    common = Path(git("rev-parse", "--git-common-dir").decode("utf-8").strip())
+    out = []
+    for path in (common / "private-words", top / ".private-words"):
+        if path.is_file():
+            out += [w.strip() for w in path.read_text(encoding="utf-8-sig").splitlines() if w.strip()]
+    return out
 
 
 def check(name, data, private):
     parts = name.split("/")
     found = []
+    if any(re.search(p, name) for p in PATTERNS.values()) or any(w in name for w in private):
+        name = "(名前を伏せたファイル)"
+        found.append((name, 0, "ファイル名に個人情報か認証情報"))
     if parts[-1] not in ALLOWED and (any(fnmatch.fnmatchcase(parts[-1].lower(), n.lower()) for n in NAMES)
                                      or DIRS & set(parts[:-1])):
         found.append((name, 0, "内部資料の名前・置き場所"))
